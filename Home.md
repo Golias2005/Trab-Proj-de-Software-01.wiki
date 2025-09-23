@@ -9,5 +9,6 @@ Visão Geral do Projeto
 - [Regras de Negócio](Regras-de-Negocio.md)
 - [Casos de Uso](Casos-de-Uso.md)
 - [Requisitos Não Funcionais](Requisitos-Nao-Funcionais.md)
+- [Diagrama de Classes de Domínio](Diagrama-de-Classes-de-Dominio.md)
 
 
