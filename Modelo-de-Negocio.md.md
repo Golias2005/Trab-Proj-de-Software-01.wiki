@@ -6,4 +6,4 @@
 2. Afiliação de ONGs
 3. Recomendação de Beneficiários  
 4. Captação de Beneficiários   
-  
+5. Divulgação de Campanhas
