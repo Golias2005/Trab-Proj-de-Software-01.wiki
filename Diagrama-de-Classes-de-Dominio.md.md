@@ -1,4 +1,4 @@
-# Diagramas de Classes – Rede Mais Social
+# Diagramas de Classes – Rede Mais Social (Refeitos)
 
 Esta página apresenta os diagramas de classes elaborados para o sistema Rede Mais Social, representando tanto a visão geral quanto os dois cenários de casos de uso principais.
 
