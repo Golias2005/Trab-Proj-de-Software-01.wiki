@@ -16,7 +16,7 @@ Ele integra os dois cenários (Solicitar e Aprovar Afiliação), incluindo:
 
 ## 2. Cenário 1 – Solicitar Afiliação (Voluntário)
 
-<img width="1052" height="892" alt="image" src="https://github.com/user-attachments/assets/fb331351-b658-4914-98c5-d4a2d15ccebf" />
+<img width="1060" height="891" alt="DiagramaCenario01" src="https://github.com/user-attachments/assets/e05ea9f0-3414-4fcc-86fc-b565ef508ee5" />
 
 ### Explicação
 Representa o processo Solicitar Afiliação, em que o voluntário:
