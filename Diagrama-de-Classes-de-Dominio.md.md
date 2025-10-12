@@ -4,8 +4,7 @@ Esta página apresenta os diagramas de classes elaborados para o sistema Rede Ma
 
 ## 1. Diagrama Consolidado
 
-
-
+<img width="1721" height="898" alt="Diagrama" src="https://github.com/user-attachments/assets/cad43d86-9f2c-4127-a2e6-d25237767643" />
 
 ### Explicação
 O diagrama consolidado mostra as entidades principais do sistema e suas relações.  
