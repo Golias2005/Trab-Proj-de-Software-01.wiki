@@ -4,7 +4,7 @@ Esta página apresenta os diagramas de classes elaborados para o sistema Rede Ma
 
 ## 1. Diagrama Consolidado
 
-<img width="1216" height="885" alt="DiagramaCenario01" src="https://github.com/user-attachments/assets/0548fd47-efa9-4041-a30b-3c45818b450a" />
+
 
 
 ### Explicação
@@ -16,7 +16,7 @@ Ele integra os dois cenários (Solicitar e Aprovar Afiliação), incluindo:
 
 ## 2. Cenário 1 – Solicitar Afiliação (Voluntário)
 
-<img width="1216" height="885" alt="DiagramaCenario01" src="https://github.com/user-attachments/assets/c9a3f7d3-59e5-4fd9-af09-4978bb9cdb0e" />
+<img width="1052" height="892" alt="image" src="https://github.com/user-attachments/assets/fb331351-b658-4914-98c5-d4a2d15ccebf" />
 
 ### Explicação
 Representa o processo Solicitar Afiliação, em que o voluntário:
