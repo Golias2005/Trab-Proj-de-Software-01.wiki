@@ -5,6 +5,7 @@ Esta página apresenta os diagramas de classes elaborados para o sistema Rede Ma
 ## 1. Diagrama Consolidado
 
 Diagrama antigo:
+<img width="945" height="720" alt="image" src="https://github.com/user-attachments/assets/f1ff2b26-c523-431a-8c88-556b609f6e33" />
 
 Diagrama refeito:
 ![foto diagrama completo](https://github.com/user-attachments/assets/3ab3e712-1d53-4d70-861c-365c9cef69aa)
