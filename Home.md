@@ -8,5 +8,5 @@ Visão Geral do Projeto
 - [Casos de Uso](Casos-de-Uso.md)
 - [Diagrama de Classes de Domínio](Diagrama-de-Classes-de-Dominio.md)
 - [Diagrama de Classes de Projeto](Diagrama-de-Classes-de-Projeto.md)
-
+- [Diagram de Sequência](Diagrama-de-Sequência.md)
 
