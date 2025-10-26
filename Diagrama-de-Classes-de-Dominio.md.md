@@ -8,7 +8,7 @@ Diagrama antigo:
 <img width="945" height="720" alt="image" src="https://github.com/user-attachments/assets/f1ff2b26-c523-431a-8c88-556b609f6e33" />
 
 Diagrama refeito:
-![foto diagrama completo](https://github.com/user-attachments/assets/3ab3e712-1d53-4d70-861c-365c9cef69aa)
+![foto diagrama completo](https://github.com/user-attachments/assets/29ac6a55-0218-40a0-a388-cee7effd44d6)
 
 ### Explicação
 O diagrama consolidado mostra as entidades principais do sistema e suas relações.  
@@ -23,7 +23,7 @@ Diagrama antigo:
 (Perdi o arquivo)
 
 Diagrama refeito:
-![foto diagrama 1](https://github.com/user-attachments/assets/415d9aa7-c8f2-4d7d-8b51-a86a32c72116)
+![foto diagrama 1](https://github.com/user-attachments/assets/9ead08b2-79e4-4287-948e-6fbf57bcc026)
 
 ### Explicação
 Representa o processo Solicitar Afiliação, em que o voluntário:
@@ -40,7 +40,7 @@ Diagrama antigo:
 (Perdi o arquivo)
 
 Diagrama novo:
-![foto diagrama 2](https://github.com/user-attachments/assets/4c1d02eb-29b8-49cb-b95b-0b971f52c3cb)
+![foto diagrama 2](https://github.com/user-attachments/assets/c4e13e1d-eaae-474a-8fe5-63f0ea32d297)
 
 ### Explicação
 Representa o processo Aprovar Afiliação, em que o administrador da Rede Mais Social:
