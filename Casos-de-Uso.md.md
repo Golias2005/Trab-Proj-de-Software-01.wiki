@@ -1,4 +1,4 @@
-# 🖥️ Casos de Uso
+# Casos de Uso
 
 ## Cenário 1 – Solicitar Afiliação (Voluntário)
 - Ator principal: Voluntário  
