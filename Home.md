@@ -9,4 +9,5 @@ Visão Geral do Projeto
 - [Diagrama de Classes de Domínio](Diagrama-de-Classes-de-Dominio.md)
 - [Diagrama de Classes de Projeto](Diagrama-de-Classes-de-Projeto.md)
 - [Diagrama de Comunicação](Diagrama-de-Comunicação.md)
+- [MER e Script SQL](MER-e-Script-SQL.md)
 
