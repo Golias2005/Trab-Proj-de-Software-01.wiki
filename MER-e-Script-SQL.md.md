@@ -6,11 +6,12 @@
 
 ## Script SQL
 
-<img width="812" height="950" alt="SQL1" src="https://github.com/user-attachments/assets/b53f83a9-bf7c-4b3a-bc3c-1cbdeb5e9667" />
-<img width="952" height="950" alt="SQL2" src="https://github.com/user-attachments/assets/013a06c6-28e9-49f0-b521-8f77aaa4b26c" />
-<img width="995" height="933" alt="SQL3" src="https://github.com/user-attachments/assets/a5fd9393-f128-4d4a-a8d9-43f7c6384f4c" />
-<img width="970" height="930" alt="SQL4" src="https://github.com/user-attachments/assets/4992993d-1e5d-4d40-95e0-34e549c7b14e" />
-<img width="890" height="945" alt="SQL5" src="https://github.com/user-attachments/assets/8510f972-e887-4e2a-9c5b-1b112c57a9a7" />
-<img width="953" height="957" alt="SQL6" src="https://github.com/user-attachments/assets/899b830d-aa41-4c7f-876b-695544243032" />
-<img width="898" height="947" alt="SQL7" src="https://github.com/user-attachments/assets/75210d45-2363-4947-92a3-acbc74f2e40a" />
-<img width="1026" height="346" alt="SQL8" src="https://github.com/user-attachments/assets/dca16531-6c25-482c-8a2b-30f066c55ea7" />
+<img width="807" height="952" alt="SQL1" src="https://github.com/user-attachments/assets/2687d4e2-f381-476f-a502-0e85af2a451f" />
+<img width="1037" height="953" alt="SQL2" src="https://github.com/user-attachments/assets/d1d07e57-1eae-4774-9177-d48fc94ea355" />
+<img width="1060" height="922" alt="SQL3" src="https://github.com/user-attachments/assets/790639b7-bd71-4ea1-8731-570abfbfe601" />
+<img width="1090" height="955" alt="SQL4" src="https://github.com/user-attachments/assets/3e9c901c-460b-40d2-ab12-9b0506c82fb9" />
+<img width="948" height="927" alt="SQL5" src="https://github.com/user-attachments/assets/fc31a103-999a-42a9-813b-0b96676fcea9" />
+<img width="1007" height="946" alt="SQL6" src="https://github.com/user-attachments/assets/48b4b95d-3c59-48e3-8d61-723a36168eea" />
+<img width="981" height="930" alt="SQL7" src="https://github.com/user-attachments/assets/38935569-9c9d-4cec-b9cf-b9cf07275b4d" />
+<img width="925" height="347" alt="SQL8" src="https://github.com/user-attachments/assets/fbd45582-e550-49a0-9d6e-ea2e09bc2c04" />
+
