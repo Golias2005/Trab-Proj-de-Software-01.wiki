@@ -6,12 +6,12 @@
 
 ## Script SQL
 
--- 🎯 REDE MAIS SOCIAL - SCRIPT MYSQL
+REDE MAIS SOCIAL - MYSQL
 -- Criação do Banco de Dados
 CREATE DATABASE IF NOT EXISTS rede_mais_social;
 USE rede_mais_social;
 
--- 1️⃣ TABELAS PRINCIPAIS
+-- TABELAS PRINCIPAIS
 CREATE TABLE candidato (
     id INT AUTO_INCREMENT PRIMARY KEY,
     nome VARCHAR(100) NOT NULL,
@@ -41,7 +41,7 @@ CREATE TABLE termo_compromisso (
     data_criacao TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
--- 2️⃣ TABELAS DE HERANÇA (Pessoa Física/Jurídica)
+-- TABELAS DE HERANÇA (Pessoa Física/Jurídica)
 CREATE TABLE pessoa_fisica (
     id INT PRIMARY KEY,
     cpf VARCHAR(14) UNIQUE NOT NULL,
@@ -60,7 +60,7 @@ CREATE TABLE pessoa_juridica (
     FOREIGN KEY (id_representante) REFERENCES representante(id)
 );
 
--- 3️⃣ PROCESSO DE AFILIAÇÃO
+-- PROCESSO DE AFILIAÇÃO
 CREATE TABLE pedido_afiliacao (
     id INT AUTO_INCREMENT PRIMARY KEY,
     data DATE NOT NULL,
@@ -100,7 +100,7 @@ CREATE TABLE item_aceite (
     FOREIGN KEY (id_aceite) REFERENCES aceite(id) ON DELETE CASCADE
 );
 
--- 4️⃣ AVALIAÇÃO E VOLUNTARIADO
+-- AVALIAÇÃO E VOLUNTARIADO
 CREATE TABLE avaliacao (
     id INT AUTO_INCREMENT PRIMARY KEY,
     data DATE NOT NULL,
@@ -124,7 +124,7 @@ CREATE TABLE voluntario (
     FOREIGN KEY (id_pedido) REFERENCES pedido_afiliacao(id)
 );
 
--- 5️⃣ PERFIL, HABILIDADES E INTERESSES (N:N)
+-- PERFIL, HABILIDADES E INTERESSES (N:N)
 CREATE TABLE perfil (
     id INT AUTO_INCREMENT PRIMARY KEY,
     descricao VARCHAR(100) NOT NULL UNIQUE,
@@ -174,7 +174,7 @@ CREATE TABLE candidato_interesse (
     FOREIGN KEY (id_interesse) REFERENCES interesse(id) ON DELETE CASCADE
 );
 
--- 6️⃣ SISTEMA ADMINISTRATIVO
+-- SISTEMA ADMINISTRATIVO
 CREATE TABLE administrador_rms (
     id INT AUTO_INCREMENT PRIMARY KEY,
     nome VARCHAR(100) NOT NULL,
@@ -214,7 +214,7 @@ CREATE TABLE campanha (
     FOREIGN KEY (id_recomendacao) REFERENCES recomendacao(id)
 );
 
--- 7️⃣ SISTEMA DE ACESSO E NOTIFICAÇÕES
+-- SISTEMA DE ACESSO E NOTIFICAÇÕES
 CREATE TABLE login_senha (
     id INT AUTO_INCREMENT PRIMARY KEY,
     login VARCHAR(50) UNIQUE NOT NULL,
@@ -246,7 +246,7 @@ CREATE TABLE email_validacao (
     FOREIGN KEY (id_candidato) REFERENCES candidato(id)
 );
 
--- 8️⃣ ÍNDICES PARA MELHOR PERFORMANCE
+-- ÍNDICES PARA MELHOR PERFORMANCE
 CREATE INDEX idx_pedido_candidato ON pedido_afiliacao(id_candidato);
 CREATE INDEX idx_pedido_status ON pedido_afiliacao(status);
 CREATE INDEX idx_avaliacao_pedido ON avaliacao(id_pedido);
@@ -254,7 +254,7 @@ CREATE INDEX idx_voluntario_candidato ON voluntario(id_candidato);
 CREATE INDEX idx_email_validacao_token ON email_validacao(token);
 CREATE INDEX idx_email_validacao_expiracao ON email_validacao(data_expiracao);
 
--- 9️⃣ INSERÇÃO DE DADOS BÁSICOS
+-- INSERÇÃO DE DADOS BÁSICOS
 INSERT INTO perfil (descricao) VALUES 
 ('Voluntário Operacional'),
 ('Voluntário Administrativo'), 
@@ -277,7 +277,7 @@ INSERT INTO termo_compromisso (titulo, descricao) VALUES
 ('Termo de Conduta', 'Regras de comportamento e ética para voluntários'),
 ('Termo de Privacidade', 'Política de tratamento de dados pessoais');
 
--- 🔟 VIEWS ÚTEIS
+-- VIEWS ÚTEIS
 CREATE VIEW view_candidatos_ativos AS
 SELECT 
     c.id, c.nome, c.email,
